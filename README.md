@@ -1,17 +1,7 @@
 <h1 align="left">Hi 👋, I'm Anoshor Paul</h1>
 
 <p>Coding and Building.... *beep beep* token limit reached</p>
-
----
-
-### 🛠️ some techs..? 
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-boot-original.svg" alt="Spring Boot" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
-</p>
+"Make use of AI - dont let AI make use of you -- no wait dont --- "
 
 ---
 
