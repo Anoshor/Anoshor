@@ -16,15 +16,14 @@
 ---
 
 ### 📫 Connect With Me
-
 <p align="left">
-  <a href="mailto:anoshorpaul@gmail.com">
+  <a href="mailto:anoshorpaul@gmail.com" style="margin-right: 12px;">
     <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" width="28" alt="Gmail" />
-  </a>
-  <a href="https://linkedin.com/in/anoshor-paul-2aa5b0229" target="_blank">
+  </a>&nbsp;&nbsp;
+  <a href="https://linkedin.com/in/anoshor-paul-2aa5b0229" target="_blank" style="margin-right: 12px; margin-left: 12px;">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="28" alt="LinkedIn" />
-  </a>
-  <a href="https://leetcode.com/anoshor" target="_blank">
+  </a>&nbsp;&nbsp;
+  <a href="https://leetcode.com/anoshor" target="_blank" style="margin-left: 12px;">
     <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" width="28" alt="LeetCode" />
   </a>
 </p>
