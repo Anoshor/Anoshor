@@ -1,6 +1,6 @@
 <h1 align="left">Hi 👋, I'm Anoshor Paul</h1>
 
-<p>I love coding and building things that solve real problems. I also enjoy working across the stack when needed.</p>
+<p>Coding and Building.... *beep beep* token limit reached</p>
 
 ---
 
