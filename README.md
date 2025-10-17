@@ -1,4 +1,4 @@
-<h1 align="left">Hi 👋, I'm Anoshor Paul</h1>
+<h1 align="left">Hello 👋 I'm Anoshor Paul</h1>
 
 <p>Coding and Building.... *beep beep* token limit reached</p>
 "Make use of AI - dont let AI make use of you -- no wait dont --- "
