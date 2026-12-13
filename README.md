@@ -5,15 +5,11 @@
 
 ---
 
-### 📫 Connect With Me
+### Connect with me
+
 <p align="left">
-  <a href="mailto:anoshorpaul@gmail.com" style="margin-right: 12px;">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" width="28" alt="Gmail" />
-  </a>&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/anoshor-paul-2aa5b0229" target="_blank" style="margin-right: 12px; margin-left: 12px;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="28" alt="LinkedIn" />
-  </a>&nbsp;&nbsp;
-  <a href="https://leetcode.com/anoshor" target="_blank" style="margin-left: 12px;">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" width="28" alt="LeetCode" />
-  </a>
+  <a href="https://linkedin.com/in/anoshor"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/Anoshor"><img src="https://img.shields.io/badge/LeetCode-2175-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  <a href="https://anoshor.com"><img src="https://img.shields.io/badge/anoshor.com-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="mailto:anoshorpaul@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
