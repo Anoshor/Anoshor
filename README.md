@@ -9,7 +9,7 @@
 ### Things I made because I was curious
 
 - ⌨️ **[TypeFaster](https://github.com/Anoshor/typefaster-cli)**: a typing game that lives in your terminal. Live multiplayer, ghost races and a coach for your worst keys. `pipx install typefaster-cli`
-- 📜 **[Kannada scene text](https://github.com/Anoshor/Resilient-Kannada-Scene-Text-Detection)**: teaching a model to find Kannada in street photos. Published at an IEEE conference, with an [open dataset](https://github.com/Anoshor/KannadaSceneTextDataset).
+- 📜 **[Open scene-text dataset](https://github.com/Anoshor/KannadaSceneTextDataset)**: annotated street photos for teaching models to read a local Indian language in the wild. Built for our IEEE paper.
 - ✍️ **[Medium](https://medium.com/@anoshorpaul)**: mild rants about AI tourists, answer keys and protocols.
 
 ---
